@@ -47,7 +47,7 @@ export function App() {
   return (
     <>
       <header className="bar"><AllProjects /><a className="brand" href="./" aria-label="Raff, home">raff</a>
-        <nav><button type="button" className="text" onClick={() => setSheet("orders")}><Icon name="list" /><span>Orders</span></button>
+        <nav><button type="button" className="text" aria-label="Orders" onClick={() => setSheet("orders")}><Icon name="list" /><span>Orders</span></button>
           <button type="button" className="bagbtn" onClick={() => setSheet("bag")} aria-label={`Bag, ${count} items`}><Icon name="bag" /><b>{count}</b></button></nav></header>
       <main>
         <section className="ask"><h1>What are you after?</h1>
